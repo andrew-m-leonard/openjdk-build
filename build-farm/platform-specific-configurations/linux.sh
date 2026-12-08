@@ -256,14 +256,17 @@ then
   uptime
   free
   echo "ps -fu jenkins"
-  echo "AAAAAAAAAAAAAAAAAA"
-  id
-  echo "HHHHHHHHHHHHHHHHHHH"
-  cat /etc/passwd
-  echo "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
-  ps -ef
   echo "=== END OF ARM32 STATUS CHECK ==="
 fi
+
+echo "AAAAAAAAAAAAAAAAAA"
+id
+echo "HHHHHHHHHHHHHHHHHHH"
+cat /etc/passwd
+echo "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+ps -ef
+
+
 
 # Disable PCH (precompiled-headers) for jdk-21+ Temurin builds, to ensure deterministic reproducible builds
 # ref: https://github.com/adoptium/temurin-build/issues/4401
