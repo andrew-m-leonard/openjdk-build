@@ -255,7 +255,13 @@ then
   echo "=== START OF ARM32 STATUS CHECK ==="
   uptime
   free
-  ps -fu jenkins
+  echo "ps -fu jenkins"
+  echo "AAAAAAAAAAAAAAAAAA"
+  id
+  echo "HHHHHHHHHHHHHHHHHHH"
+  cat /etc/passwd
+  echo "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
+  ps -ef
   echo "=== END OF ARM32 STATUS CHECK ==="
 fi
 
